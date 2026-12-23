@@ -1,0 +1,5 @@
+N   Nombres             A.paterno       A.materno   Nota    Edad
+1   Jhosep Gustavo      Coronado        Alvarez     16      19
+2   Juan Carlos         Mamani          -Papay      19      19
+3   Leo Fabian          Quispe          Yupanqui    15      -
+4   Juan Pablo          Mamani          Quispe      13      18
